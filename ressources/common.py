@@ -2097,6 +2097,8 @@ def lora_model_list(model, *args):
             "KappaNeuro/pierre-auguste-renoir-style":("Pierre Auguste Renoir Style.safetensors", "Pierre Auguste Renoir Style - "),
             "sWizad/pokemon-trainer-sprite-pixelart":("sWizad/pokemon-trainer-sprite-pixelart", ""),
             "davidrd123/Hiroshige-SDXL-LoRA":("pytorch_lora_weights.safetensors", "hshge"),
+            "e-n-v-y/envy-scifi-streamline-xl-01":("EnvyScifiStreamlineXL01.safetensors", "scifi streamline modern, utopian cyberpunk"),
+            "mindlywork/WaterBelnds1":("WaterBelnds1.safetensors", "WaterBelnds1"),
             "-[ 👌 🪧 Posters SDXL LoRA ]-":("SDXL-Caricaturized-Lora.safetensors", "Caricaturized"),
             "Norod78/SDXL-Caricaturized-Lora":("SDXL-Caricaturized-Lora.safetensors", "Caricaturized"),
             "artificialguybr/movie-poster-redmond-for-sd-xl-create-movie-poster-images":("MoviePosterRedmond-MoviePoster-MoviePosterRedAF.safetensors", "Movie Poster, MoviePosterAF"),
