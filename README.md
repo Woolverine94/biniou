@@ -22,6 +22,10 @@
 
 ## Updates
 
+  * 🆕 **2026-12-05** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end models [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://hf.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF), [bartowski/Inkling-2-Mini-GGUF](https://hf.co/bartowski/Inkling-2-Mini-GGUF) and for specialized models [bartowski/cerebras_Qwen3-Coder-REAP-25B-A3B-GGUF](https://hf.co/bartowski/cerebras_Qwen3-Coder-REAP-25B-A3B-GGUF), [bartowski/Apexintelligence-AI_Apex-35B-V1.0-GGUF](https://hf.co/bartowski/Apexintelligence-AI_Apex-35B-V1.0-GGUF).
+    - Add support for SDXL LoRA models [ntc-ai/SDXL-LoRA-slider.unreal-engine](https://hf.co/ntc-ai/SDXL-LoRA-slider.unreal-engine), [op74185/watercolor-illustration](https://hf.co/op74185/watercolor-illustration), [e-n-v-y/envy-scifi-streamline-xl-01](https://hf.co/e-n-v-y/envy-scifi-streamline-xl-01) and [mindlywork/WaterBelnds1](https://hf.co/mindlywork/WaterBelnds1).
+
   * 🆕 **2026-11-28** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot specialized models [peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF-MTP](https://hf.co/peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF-MTP) and [prithivMLmods/Qwen3.5-4B-GLB-3D-Coder-MTP-Repacked](https://hf.co/prithivMLmods/Qwen3.5-4B-GLB-3D-Coder-MTP-Repacked). This last one litteraly "kick ass" and can generate a neat web page embedding a downloadable 3D model in .glb format, from a simple prompt describing the object (e.g. "Create a X."), and should be usable with only 4GB RAM. Definitely worth the try if you have any kind of interest in 3D modeling.
     - Add support for Flux model [Raelina/Raemu-Flux](https://hf.co/Raelina/Raemu-Flux).
@@ -45,12 +49,6 @@
     - Add support for MusicGen model [TevinWang/mixart-gen](https://hf.co/TevinWang/mixart-gen).
     - Add support for MusicGen Melody model [smarters/musicgen-melody-csi](https://hf.co/smarters/musicgen-melody-csi).
     - Add support for SDXL LoRA models [sWizad/pokemon-trainer-sprite-pixelart](https://hf.co/sWizad/pokemon-trainer-sprite-pixelart), [CiroN2022/toy-face](https://hf.co/CiroN2022/toy-face), [davidrd123/Hiroshige-SDXL-LoRA](https://hf.co/davidrd123/Hiroshige-SDXL-LoRA) and [KappaNeuro/origami](https://hf.co/KappaNeuro/origami).
-
-  * 🆕 **2026-10-31** : 🔥 ***Weekly update*** 🔥 >
-    - Add support for Chatbot high-end model [bartowski/MiniCPM-V-4.7-35B-A3B-GGUF](https://hf.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF) and tiny model [unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF](https://hf.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF).
-    - Add support for PixArt-Alpha Sigma model [dattrong/pixart-sigma-512](https://hf.co/dattrong/pixart-sigma-512).
-    - Add support for MusicGen model [pharoAIsanders420/musicgen-small-dnb](https://hf.co/pharoAIsanders420/musicgen-small-dnb).
-    - Add support for Flux LoRA models [CiroN2022/beetlejuice-1988-flux-v1](https://hf.co/CiroN2022/beetlejuice-1988-flux-v1), [merve/trained-flux-lora-lego](https://hf.co/merve/trained-flux-lora-lego), [CiroN2022/futujapan-flux-v1](https://hf.co/CiroN2022/futujapan-flux-v1) and [CiroN2022/invasion-graphics-flux-v10](https://hf.co/CiroN2022/invasion-graphics-flux-v10).
 
 [Updates archive](https://github.com/Woolverine94/biniou/wiki/Updates-archive)
 
