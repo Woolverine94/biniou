@@ -183,6 +183,7 @@ model_list_llamacpp_builtin = {
     "bartowski/smolagents_SmolVLM2-2.2B-Instruct-Agentic-GUI-GGUF":("smolagents_SmolVLM2-2.2B-Instruct-Agentic-GUI-Q5_K_M.gguf", prompt_template_list_llamacpp["Qwen 3"][0], std_system_prompt),
     "dranger003/MambaHermes-3B-GGUF":("ggml-mambahermes-3b-q5_k.gguf", prompt_template_list_llamacpp["Alpaca"][0], prompt_template_list_llamacpp["Alpaca"][1]),
 #    "bartowski/ibm-granite_granite-4.0-tiny-preview-GGUF":("ibm-granite_granite-4.0-tiny-preview-Q5_K_M.gguf", prompt_template_list_llamacpp["Granite"][0], std_system_prompt),
+    "bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF":("Vortecks_LFM3-1.7B-Heretic-Abliterated-Q5_K_M.gguf", "<|startoftext|><|im_start|>system\n{system_prompt}<|im_end|>\n<|im_start|>user\n{prompt}<|im_end|>\n<|im_start|>assistant\n<think>", std_system_prompt),
     "LiquidAI/LFM2-2.6B-GGUF":("LFM2-2.6B-Q5_K_M.gguf", "<|startoftext|><|im_start|>user\n{prompt}<|im_end|>\n<|im_start|>assistant", std_system_prompt),
     "LiquidAI/LFM2-1.2B-GGUF":("LFM2-1.2B-Q5_K_M.gguf", "<|startoftext|><|im_start|>user\n{prompt}<|im_end|>\n<|im_start|>assistant", std_system_prompt),
     "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF":("LiquidAI_LFM2.5-1.2B-Instruct-Q5_K_M.gguf", prompt_template_list_llamacpp["LFM2"][0], std_system_prompt),
