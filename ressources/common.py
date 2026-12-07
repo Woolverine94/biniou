@@ -2605,6 +2605,8 @@ def lora_model_list(model, *args):
             "CiroN2022/invasion-graphics-flux-v10":("Invasion_Graphics_Flux.safetensors", "Nessuno"),
             "Crowbar-Dub/magazine-cutout-flux-lora":("lora.safetensors", "MGZN"),
             "busetolunay/building_flux_lora_v3":("building_flux_lora_v3.safetensors", "a0ce"),
+            "glif/how2draw":("How2Draw-V2_000002800.safetensors", "How2Draw"),
+            "glif/Gesture-Draw":("Gesture_Draw_v1.safetensors", "gstdrw style"),
              "-[ 🏆 🐢 🇯🇵 Anime Flux LoRA ]-":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "alvarobartt/ghibli-characters-flux-lora":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "dataautogpt3/FLUX-AestheticAnime":("Flux_1_Dev_LoRA_AestheticAnime.safetensors", ""),
