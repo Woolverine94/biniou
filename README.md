@@ -22,6 +22,11 @@
 
 ## Updates
 
+  * 🆕 **2026-12-12** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized models [bartowski/xtools-at_Qwensploit-V2-27B-CyberSecurity-Qwen3.8-GGUF](https://hf.co/bartowski/xtools-at_Qwensploit-V2-27B-CyberSecurity-Qwen3.8-GGUF), [mradermacher/artex-coder-7b-i1-GGUF](https://hf.co/mradermacher/artex-coder-7b-i1-GGUF) and tiny model [bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF](https://hf.co/), [](https://hf.co/bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF).
+    - Add support for Llava model [rogerxi/Spatial-LLaVA-7B-gguf](https://hf.co/rogerxi/Spatial-LLaVA-7B-gguf)
+    - Add support for Flux LoRA models [glif/how2draw](https://hf.co/glif/how2draw), [glif/Gesture-Draw](https://hf.co/glif/Gesture-Draw), [toxicwind/flux-training-textless-creatures](https://hf.co/toxicwind/flux-training-textless-creatures) and [glif/ClayDay](https://hf.co/glif/ClayDay).
+
   * 🆕 **2026-12-05** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://hf.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF), [bartowski/Inkling-2-Mini-GGUF](https://hf.co/bartowski/Inkling-2-Mini-GGUF) and for specialized models [bartowski/cerebras_Qwen3-Coder-REAP-25B-A3B-GGUF](https://hf.co/bartowski/cerebras_Qwen3-Coder-REAP-25B-A3B-GGUF), [bartowski/Apexintelligence-AI_Apex-35B-V1.0-GGUF](https://hf.co/bartowski/Apexintelligence-AI_Apex-35B-V1.0-GGUF).
     - Add support for SDXL LoRA models [ntc-ai/SDXL-LoRA-slider.unreal-engine](https://hf.co/ntc-ai/SDXL-LoRA-slider.unreal-engine), [op74185/watercolor-illustration](https://hf.co/op74185/watercolor-illustration), [e-n-v-y/envy-scifi-streamline-xl-01](https://hf.co/e-n-v-y/envy-scifi-streamline-xl-01) and [mindlywork/WaterBelnds1](https://hf.co/mindlywork/WaterBelnds1).
@@ -43,12 +48,6 @@
     - Add support for Flux LoRA models [uwcc/PenScribble](https://hf.co/uwcc/PenScribble), [uwcc/Crayonism](https://hf.co/uwcc/Crayonism), [fofr/flux-pareidolia](https://hf.co/fofr/flux-pareidolia) and [Crowbar-Dub/magazine-cutout-flux-lora](https://hf.co/Crowbar-Dub/magazine-cutout-flux-lora).
     - UI Enhancement for Musicgen Melody.
     - Critical bugfix for for import error in protobuf module when using images modules.
-
-  * 🆕 **2026-11-07** : 🔥 ***Weekly update*** 🔥 >
-    - Add support for Chatbot high-end model [bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF](https://hf.co/bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF) and tiny model [QUASAR-QAT/Qwen3.5-4B-QUASAR-Q4_0-GGUF](https://hf.co/QUASAR-QAT/Qwen3.5-4B-QUASAR-Q4_0-GGUF).
-    - Add support for MusicGen model [TevinWang/mixart-gen](https://hf.co/TevinWang/mixart-gen).
-    - Add support for MusicGen Melody model [smarters/musicgen-melody-csi](https://hf.co/smarters/musicgen-melody-csi).
-    - Add support for SDXL LoRA models [sWizad/pokemon-trainer-sprite-pixelart](https://hf.co/sWizad/pokemon-trainer-sprite-pixelart), [CiroN2022/toy-face](https://hf.co/CiroN2022/toy-face), [davidrd123/Hiroshige-SDXL-LoRA](https://hf.co/davidrd123/Hiroshige-SDXL-LoRA) and [KappaNeuro/origami](https://hf.co/KappaNeuro/origami).
 
 [Updates archive](https://github.com/Woolverine94/biniou/wiki/Updates-archive)
 
