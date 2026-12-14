@@ -2101,6 +2101,8 @@ def lora_model_list(model, *args):
             "e-n-v-y/envy-scifi-streamline-xl-01":("EnvyScifiStreamlineXL01.safetensors", "scifi streamline modern, utopian cyberpunk"),
             "mindlywork/WaterBelnds1":("WaterBelnds1.safetensors", "WaterBelnds1"),
             "op74185/watercolor-illustration":("watercolor-illustration.safetensors", "<s0><s1>"),
+            "rehansaeed-dev/sdxl-lora-cyberpunk":("cyberpunk.safetensors", ""),
+            "Muapi/louis-comfort-tiffany-style":("louis-comfort-tiffany-style.safetensors", "Louis Comfort Tiffany Style page"),
             "-[ 👌 🪧 Posters SDXL LoRA ]-":("SDXL-Caricaturized-Lora.safetensors", "Caricaturized"),
             "Norod78/SDXL-Caricaturized-Lora":("SDXL-Caricaturized-Lora.safetensors", "Caricaturized"),
             "artificialguybr/movie-poster-redmond-for-sd-xl-create-movie-poster-images":("MoviePosterRedmond-MoviePoster-MoviePosterRedAF.safetensors", "Movie Poster, MoviePosterAF"),
