@@ -2138,6 +2138,7 @@ def lora_model_list(model, *args):
             "multimodalart/envy-pulp-horror-xl-01":("EnvyPulpHorrorXL01.safetensors", "pulp horror"),
             "CiroN2022/toy-face":("toy_face_sdxl.safetensors", ""),
             "KappaNeuro/origami":("ORIGAMI.safetensors", "ORIGAMI - "),
+            "artificialguybr/ColoringBookRedmond-V2":("ColoringBookRedmond-ColoringBook-ColoringBookAF.safetensors", "ColoringBookAF, Coloring Book"),
             "-[ 👌 🇯🇵 Anime SDXL LoRA ]-":("Studio Ghibli Style.safetensors", "Studio Ghibli Style - "),
             "KappaNeuro/studio-ghibli-style":("Studio Ghibli Style.safetensors", "Studio Ghibli Style - "),
             "mnemic/MinionStyleXL-SDXL-LoRA":("MinionStyleXL.safetensors", "MinionStyle"),
@@ -2155,6 +2156,7 @@ def lora_model_list(model, *args):
             "Muapi/90-s-anime-melancholy-anima-illustriousxl-zimageturbo-flux-chroma":("90-s-anime-melancholy-anima-illustriousxl-zimageturbo-flux-chroma.safetensors", "90s_melancholy, retro"),
             "alvdansen/archfey_anime":("araminta_k_archfey_anime.safetensors", ""),
             "e-n-v-y/envy-cel-shaded-xl-01":("EnvyCelShadedXL01.safetensors", ""),
+            "artificialguybr/LineAniRedmond-LinearMangaSDXL-V2":("LineAniRedmondV2-Lineart-LineAniAF.safetensors", "LineAniAF"),
             "-[ 🏠 Local models ]-":("", ""),
         }
     elif is_sd3(model):
