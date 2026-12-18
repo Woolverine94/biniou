@@ -168,6 +168,7 @@ model_list_faceid_ip_builtin = [
     "zenless-lab/sdxl-anything-xl",
     "neta-art/neta-xl-2.0",
     "John6666/illustrious-pencil-xl-v110-sdxl",
+    "wssdaas/nova-anime-xl-ilv-19.0",
 ]
 
 for k in range(len(model_list_faceid_ip_builtin)):
