@@ -22,8 +22,14 @@
 
 ## Updates
 
+  * 🆕 **2026-12-19** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized models [bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF](https://hf.co/bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF).
+    - Add support for MusicGen model [smarters/musicgen-large-csi](https://hf.co/smarters/musicgen-large-csi).
+    - Add support for SDXL model [wssdaas/nova-anime-xl-ilv-19.0](https://hf.co/wssdaas/nova-anime-xl-ilv-19.0).
+    - Add support for SDXL LoRA models [rehansaeed-dev/sdxl-lora-cyberpunk](https://hf.co/rehansaeed-dev/sdxl-lora-cyberpunk), [Muapi/louis-comfort-tiffany-style](https://hf.co/Muapi/louis-comfort-tiffany-style), [artificialguybr/ColoringBookRedmond-V2](https://hf.co/artificialguybr/ColoringBookRedmond-V2) and [artificialguybr/LineAniRedmond-LinearMangaSDXL-V2](https://hf.co/artificialguybr/LineAniRedmond-LinearMangaSDXL-V2).
+
   * 🆕 **2026-12-12** : 🔥 ***Weekly update*** 🔥 >
-    - Add support for Chatbot specialized models [bartowski/xtools-at_Qwensploit-V2-27B-CyberSecurity-Qwen3.8-GGUF](https://hf.co/bartowski/xtools-at_Qwensploit-V2-27B-CyberSecurity-Qwen3.8-GGUF), [mradermacher/artex-coder-7b-i1-GGUF](https://hf.co/mradermacher/artex-coder-7b-i1-GGUF) and tiny model [bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF](https://hf.co/), [](https://hf.co/bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF).
+    - Add support for Chatbot specialized models [bartowski/xtools-at_Qwensploit-V2-27B-CyberSecurity-Qwen3.8-GGUF](https://hf.co/bartowski/xtools-at_Qwensploit-V2-27B-CyberSecurity-Qwen3.8-GGUF), [mradermacher/artex-coder-7b-i1-GGUF](https://hf.co/mradermacher/artex-coder-7b-i1-GGUF) and tiny model [bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF](https://hf.co/bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF).
     - Add support for Llava model [rogerxi/Spatial-LLaVA-7B-gguf](https://hf.co/rogerxi/Spatial-LLaVA-7B-gguf)
     - Add support for Flux LoRA models [glif/how2draw](https://hf.co/glif/how2draw), [glif/Gesture-Draw](https://hf.co/glif/Gesture-Draw), [toxicwind/flux-training-textless-creatures](https://hf.co/toxicwind/flux-training-textless-creatures) and [glif/ClayDay](https://hf.co/glif/ClayDay).
 
@@ -41,13 +47,6 @@
     - Add support for Chatbot model [Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF](https://hf.co/Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF) and specialized model [bartowski/wesjos_Spark-x2.6-4B-HTML-GGUF](https://hf.co/bartowski/wesjos_Spark-x2.6-4B-HTML-GGUF).
     - Add support for MusicGen model [Z3K3/jubbaModel](https://hf.co/Z3K3/jubbaModel).
     - Add support for Flux LoRA models [Muapi/m-tal-hurlant-comics-moebius-bilal-druillet](https://hf.co/Muapi/m-tal-hurlant-comics-moebius-bilal-druillet), [daliborkatgmaildotcom/cyberpink](https://hf.co/daliborkatgmaildotcom/cyberpink), [bingbangboom/flux_colorscape](https://hf.co/bingbangboom/flux_colorscape) and [glif/anime-blockprint-style](https://hf.co/glif/anime-blockprint-style).
-
-  * 🆕 **2026-11-14** : 🔥 ***Weekly update*** 🔥 >
-    - Add support for Chatbot tiny model [bartowski/Lythri_Lythri-Tada-4B-GGUF](https://hf.co/bartowski/Lythri_Lythri-Tada-4B-GGUF) and update of high-end model Hemmingway to [bartowski/HemmingwayAI_Hemmingway-1.5-GGUF](https://hf.co/bartowski/HemmingwayAI_Hemmingway-1.5-GGUF).
-    - Add support for MusicGen model [derrickdso/samplegen-small](https://hf.co/derrickdso/samplegen-small).
-    - Add support for Flux LoRA models [uwcc/PenScribble](https://hf.co/uwcc/PenScribble), [uwcc/Crayonism](https://hf.co/uwcc/Crayonism), [fofr/flux-pareidolia](https://hf.co/fofr/flux-pareidolia) and [Crowbar-Dub/magazine-cutout-flux-lora](https://hf.co/Crowbar-Dub/magazine-cutout-flux-lora).
-    - UI Enhancement for Musicgen Melody.
-    - Critical bugfix for for import error in protobuf module when using images modules.
 
 [Updates archive](https://github.com/Woolverine94/biniou/wiki/Updates-archive)
 
