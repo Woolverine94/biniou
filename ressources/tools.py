@@ -14,9 +14,48 @@ from tqdm import tqdm
 from pathlib import Path
 import torch
 
+try:
+    from .path_safety import resolve_within_directory
+except ImportError:  # direct use as a top-level module, see usage above
+    from path_safety import resolve_within_directory
+
+def _delete_model_entries(delete_models_list, allowed_directories):
+    '''Delete listed model entries, refusing paths outside the allowed directories.
+
+    Entries come from the model listers as ``path:size``. The resolved
+    path must lie strictly inside one of ``allowed_directories``;
+    anything else, including an allowed directory itself, a ``..``
+    escape, or a symlink pointing outside, is left untouched.
+    '''
+    for entry in delete_models_list or []:
+        if not isinstance(entry, str) or not entry:
+            continue
+        if sys.platform == 'win32':
+            path = entry.replace(':' + entry.split(':')[-1], '')
+        else:
+            path = entry.split(':')[0]
+        path = path.strip()
+        target = resolve_within_directory(path, allowed_directories)
+        if target is None:
+            print(f'>>>[Models cleaner ]: Refusing to delete path outside the models directory: {path}')
+            continue
+        if target.is_file():
+            target.unlink()
+        elif target.is_dir():
+            shutil.rmtree(target)
+        else:
+            continue
+        print(f'>>>[Models cleaner ]: Model {target} deleted.')
+
+
 class biniouModelsManager:
     def __init__(self, models_dir):
         self.models_dir = models_dir
+        # modelslister() also lists the Hugging Face cache, so entries
+        # from there must remain deletable.
+        self.extra_deletable_directories = [
+            os.path.join(os.path.expanduser('~'), '.cache', 'huggingface', 'hub')
+        ]
 
     def directory_security_check_model(self, directory):
         self.directory = directory
@@ -101,17 +140,10 @@ class biniouModelsManager:
         return models_list
 
     def modelsdeleter(self, delete_models_list):
-        self.delete_models_list = delete_models_list
-        for i in range(len(delete_models_list)):
-            if sys.platform == "win32":
-                self.delete_model = self.delete_models_list[i].replace(":" +self.delete_models_list[i].split(":")[-1], "")
-            elif sys.platform == "linux" or sys.platform == "darwin":
-                self.delete_model = self.delete_models_list[i].split(":")[0]
-            if os.path.isfile(self.delete_model):
-                os.remove(self.delete_model)
-            elif os.path.isdir(self.delete_model):
-                shutil.rmtree(self.delete_model)
-            print(f">>>[Models cleaner 🧹 ]: Model {self.delete_model} deleted.")
+        _delete_model_entries(
+            delete_models_list,
+            [self.models_dir, *getattr(self, 'extra_deletable_directories', ())],
+        )
         return
 
     def modelsdownloader(self,):
@@ -161,17 +193,10 @@ class biniouLoraModelsManager:
         return self.models_list
 
     def modelsdeleter(self, delete_models_list):
-        self.delete_models_list = delete_models_list
-        for i in range(len(delete_models_list)):
-            if sys.platform == "win32":
-                self.delete_model = self.delete_models_list[i].replace(":" +self.delete_models_list[i].split(":")[-1], "")
-            elif sys.platform == "linux" or sys.platform == "darwin":
-                self.delete_model = self.delete_models_list[i].split(":")[0]
-            if os.path.isfile(self.delete_model):
-                os.remove(self.delete_model)
-            elif os.path.isdir(self.delete_model):
-                shutil.rmtree(self.delete_model)
-            print(f">>>[LoRA models manager 🛠️ ]: LoRA model {self.delete_model} deleted.")
+        _delete_model_entries(
+            delete_models_list,
+            [self.models_dir, *getattr(self, 'extra_deletable_directories', ())],
+        )
         return
 
     def modelsdownloader(self, url, progress=gr.Progress(track_tqdm=True)):
@@ -234,17 +259,10 @@ class biniouTextinvModelsManager:
         return self.models_list
 
     def modelsdeleter(self, delete_models_list):
-        self.delete_models_list = delete_models_list
-        for i in range(len(delete_models_list)):
-            if sys.platform == "win32":
-                self.delete_model = self.delete_models_list[i].replace(":" +self.delete_models_list[i].split(":")[-1], "")
-            elif sys.platform == "linux" or sys.platform == "darwin":
-                self.delete_model = self.delete_models_list[i].split(":")[0]
-            if os.path.isfile(self.delete_model):
-                os.remove(self.delete_model)
-            elif os.path.isdir(self.delete_model):
-                shutil.rmtree(self.delete_model)
-            print(f">>>[Textual inversion manager 🛠️ ]: Textual inversion {self.delete_model} deleted.")
+        _delete_model_entries(
+            delete_models_list,
+            [self.models_dir, *getattr(self, 'extra_deletable_directories', ())],
+        )
         return
 
     def modelsdownloader(self, url, progress=gr.Progress(track_tqdm=True)):

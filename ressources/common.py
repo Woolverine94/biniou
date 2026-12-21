@@ -19,6 +19,7 @@ from diffusers.pipelines.stable_diffusion import StableDiffusionSafetyChecker
 from transformers import AutoFeatureExtractor
 import numpy as np
 from ressources.scheduler import *
+from ressources.path_safety import resolve_child_file
 import exiv2
 import ffmpeg
 import music_tag
@@ -563,11 +564,14 @@ def test_ini_exist(module) :
         return False
 
 def del_cfg(module) :
-    os.remove(f".ini/{module}.cfg")
-    return 
+    cfgfile = resolve_child_file('.ini', f'{module}.cfg') if module else None
+    if cfgfile is not None and cfgfile.exists():
+        cfgfile.unlink()
 
 def del_ini(module) :
-    os.remove(f".ini/{module}.ini")
+    inifile = resolve_child_file('.ini', f'{module}.ini') if module else None
+    if inifile is not None and inifile.exists():
+        inifile.unlink()
     return 
 
 def detect_device():
