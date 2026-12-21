@@ -36,8 +36,8 @@ tools = load_module("biniou_tools", RESSOURCES / "tools.py")
 
 MANAGERS = (
     tools.biniouModelsManager,
-    tools.biniouLoraManager,
-    tools.biniouControlnetManager,
+    tools.biniouLoraModelsManager,
+    tools.biniouTextinvModelsManager,
 )
 
 
