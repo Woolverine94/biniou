@@ -1,0 +1,29 @@
+name: Python tests
+
+on:
+  push:
+    paths:
+      - "ressources/**"
+      - "tests/**"
+      - ".github/workflows/python-tests.yml"
+  pull_request:
+    paths:
+      - "ressources/**"
+      - "tests/**"
+      - ".github/workflows/python-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile changed modules
+        run: python -m py_compile ressources/path_safety.py ressources/tools.py ressources/common.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
