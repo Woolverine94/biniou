@@ -30,6 +30,7 @@ modellist_musicgen = [
     "derrickdso/samplegen-small",
     "Z3K3/jubbaModel",
     "smarters/musicgen-large-csi",
+    "smarters/musicgen-small-csi",
 ]
 
 # Bouton Cancel
