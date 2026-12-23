@@ -355,6 +355,7 @@ model_list_llamacpp_builtin = {
     "bartowski/wesjos_Spark-x2.6-4B-HTML-GGUF":("wesjos_Spark-x2.6-4B-HTML-Q5_K_M.gguf", "<｜start▁of▁sentence｜><|System|>\nYou are Mario-html. You are a helpful assistant who generates nice visual content.\n`thinking_effort` guides on how much to think in your thinking channel (not including the response channel), supported values include `low` and `high`.\nNow the system is invoked with `thinking_effort=high`.\n\n{system_prompt}<｜end▁of▁sentence｜><｜start▁of▁sentence｜><|User|>{prompt}<｜end▁of▁sentence｜><｜start▁of▁sentence｜><|Bot|><think>", std_system_prompt),
     "prithivMLmods/Qwen3.5-4B-GLB-3D-Coder-MTP-Repacked":("GGUF/Qwen3.5-4B-GLB-3D-Coder-MTP.Q5_K_M.gguf", prompt_template_list_llamacpp["Qwen 3.5"][0], std_system_prompt),
     "bartowski/allenai_molmoweb2_9B-GGUF":("allenai_molmoweb2_9B-Q5_K_M.gguf", prompt_template_list_llamacpp["Qwen 3.5"][0], std_system_prompt),
+    "bartowski/CodeImageGen_Pictor-27B-GGUF":("CodeImageGen_Pictor-27B-Q5_K_M.gguf", prompt_template_list_llamacpp["Qwen 3.8"][0], std_system_prompt),
     "-[ 📜 Legacy ]-":("solar-10.7b-instruct-v1.0.Q5_K_S.gguf", prompt_template_list_llamacpp["User-Assistant-Newlines"][0], ""),
     "TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF":("solar-10.7b-instruct-v1.0.Q5_K_S.gguf", prompt_template_list_llamacpp["User-Assistant-Newlines"][0], ""),
     "TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF":("collectivecognition-v1.1-mistral-7b.Q5_K_S.gguf", prompt_template_list_llamacpp["User-Assistant"][0], ""),
