@@ -2615,6 +2615,8 @@ def lora_model_list(model, *args):
             "glif/ClayDay":("flux_dev_clayhead.safetensors", "sculpted in clay"),
             "Muapi/ultimate-high-resolution-food-photography-flux-realistic-food-lora":("ultimate-high-resolution-food-photography-flux-realistic-food-lora.safetensors", "foodpho , High resolution food photography style using Sony A7RIV"),
             "Muapi/the-mask-comic-anime-film-xl-sd1.5-f1d":("the-mask-comic-anime-film-xl-sd1.5-f1d.safetensors", "cartoon, green mask, green skin, green face"),
+            "linoyts/huggy_flux_1_2500_custom_16":("pytorch_lora_weights.safetensors", "a TOK hugging face emoji"),
+            "lamm-mit/leaf_LoRA_FLUX_V3":("pytorch_lora_weights.safetensors", "a photo of <leaf microstructure>"),
              "-[ 🏆 🐢 🇯🇵 Anime Flux LoRA ]-":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "alvarobartt/ghibli-characters-flux-lora":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "dataautogpt3/FLUX-AestheticAnime":("Flux_1_Dev_LoRA_AestheticAnime.safetensors", ""),
