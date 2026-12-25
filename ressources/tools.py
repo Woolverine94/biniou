@@ -103,6 +103,7 @@ class biniouModelsManager:
     def modelsdeleter(self, delete_models_list):
         self.delete_models_list = delete_models_list
         for i in range(len(delete_models_list)):
+            self.delete_models_list[i] = self.directory_security_check_model(self.delete_models_list[i])
             if sys.platform == "win32":
                 self.delete_model = self.delete_models_list[i].replace(":" +self.delete_models_list[i].split(":")[-1], "")
             elif sys.platform == "linux" or sys.platform == "darwin":
@@ -129,6 +130,14 @@ class biniouLoraModelsManager:
         else:
             return self.directory
 
+    def url_security_check_model(self, url):
+        self.url = url
+        if (re.search("^http[s]*://", self.url) == "" or re.search("169\.254\.[0-9\.]*", self.url) != ""):
+            print("Error : Invalid or corrupted path detected ! Terminating biniou.")
+            os._exit(1)
+        else:
+            return self.url
+
     def dirlister_models(self, directory):
         self.directory = self.directory_security_check_model(directory)
         filtered_list = []
@@ -163,6 +172,7 @@ class biniouLoraModelsManager:
     def modelsdeleter(self, delete_models_list):
         self.delete_models_list = delete_models_list
         for i in range(len(delete_models_list)):
+            self.delete_models_list[i] = self.directory_security_check_model(self.delete_models_list[i])
             if sys.platform == "win32":
                 self.delete_model = self.delete_models_list[i].replace(":" +self.delete_models_list[i].split(":")[-1], "")
             elif sys.platform == "linux" or sys.platform == "darwin":
@@ -176,7 +186,7 @@ class biniouLoraModelsManager:
 
     def modelsdownloader(self, url, progress=gr.Progress(track_tqdm=True)):
         self.models_dir = self.directory_security_check_model(self.models_dir)
-        self.url = url
+        self.url = url_security_check_model(url)
         self.version = self.models_dir.split('/')[-1]
         self.filename = self.url.split('?')[0].split('/')[-1]
         self.path = "./models/lora/"+ self.version+ "/"+ self.filename
@@ -202,6 +212,14 @@ class biniouTextinvModelsManager:
         else:
             return self.directory
 
+    def url_security_check_model(self, url):
+        self.url = url
+        if (re.search("^http[s]*://", self.url) == "" or re.search("169\.254\.[0-9\.]*", self.url) != ""):
+            print("Error : Invalid or corrupted path detected ! Terminating biniou.")
+            os._exit(1)
+        else:
+            return self.url
+
     def dirlister_models(self, directory):
         self.directory = self.directory_security_check_model(directory)
         filtered_list = []
@@ -236,6 +254,7 @@ class biniouTextinvModelsManager:
     def modelsdeleter(self, delete_models_list):
         self.delete_models_list = delete_models_list
         for i in range(len(delete_models_list)):
+            self.delete_models_list[i] = self.directory_security_check_model(self.delete_models_list[i])
             if sys.platform == "win32":
                 self.delete_model = self.delete_models_list[i].replace(":" +self.delete_models_list[i].split(":")[-1], "")
             elif sys.platform == "linux" or sys.platform == "darwin":
@@ -249,7 +268,7 @@ class biniouTextinvModelsManager:
 
     def modelsdownloader(self, url, progress=gr.Progress(track_tqdm=True)):
         self.models_dir = self.directory_security_check_model(self.models_dir)
-        self.url = url
+        self.url = url_security_check_model(url)
         self.version = self.models_dir.split('/')[-1]
         self.filename = self.url.split('?')[0].split('/')[-1]
         self.path = "./models/TextualInversion/"+ self.version+ "/"+ self.filename
@@ -275,9 +294,17 @@ class biniouSDModelsDownloader:
         else:
             return self.directory
 
+    def url_security_check_model(self, url):
+        self.url = url
+        if (re.search("^http[s]*://", self.url) == "" or re.search("169\.254\.[0-9\.]*", self.url) != ""):
+            print("Error : Invalid or corrupted path detected ! Terminating biniou.")
+            os._exit(1)
+        else:
+            return self.url
+
     def modelsdownloader(self, url, progress=gr.Progress(track_tqdm=True)):
         self.models_dir = self.directory_security_check_model(self.models_dir)
-        self.url = url
+        self.url = url_security_check_model(url)
         self.filename = self.url.split('?')[0].split('/')[-1]
         self.path = self.models_dir+ "/"+ self.filename
         with req.get(self.url, stream=True) as r:
@@ -302,9 +329,17 @@ class biniouGGUFModelsDownloader:
         else:
             return self.directory
 
+    def url_security_check_model(self, url):
+        self.url = url
+        if (re.search("^http[s]*://", self.url) == "" or re.search("169\.254\.[0-9\.]*", self.url) != ""):
+            print("Error : Invalid or corrupted path detected ! Terminating biniou.")
+            os._exit(1)
+        else:
+            return self.url
+
     def modelsdownloader(self, url, progress=gr.Progress(track_tqdm=True)):
         self.models_dir = self.directory_security_check_model(self.models_dir)
-        self.url = url
+        self.url = url_security_check_model(url)
         self.filename = self.url.split('?')[0].split('/')[-1]
         self.path = self.models_dir+ "/"+ self.filename
         with req.get(self.url, stream=True) as r:
