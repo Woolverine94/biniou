@@ -22,8 +22,14 @@
 
 ## Updates
 
+  * 🆕 **2026-12-26** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized models [bartowski/allenai_molmoweb2_9B-GGUF](https://hf.co/bartowski/allenai_molmoweb2_9B-GGUF) and [bartowski/CodeImageGen_Pictor-27B-GGUF](https://hf.co/bartowski/CodeImageGen_Pictor-27B-GGUF).
+    - Add support for MusicGen model [smarters/musicgen-small-csi](https://hf.co/smarters/musicgen-small-csi).
+    - Add support for SDXL LoRA models [Muapi/ultimate-high-resolution-food-photography-flux-realistic-food-lora](https://hf.co/Muapi/ultimate-high-resolution-food-photography-flux-realistic-food-lora), [Muapi/the-mask-comic-anime-film-xl-sd1.5-f1d](https://hf.co/Muapi/the-mask-comic-anime-film-xl-sd1.5-f1d), [linoyts/huggy_flux_1_2500_custom_16](https://hf.co/linoyts/huggy_flux_1_2500_custom_16) and [lamm-mit/leaf_LoRA_FLUX_V3](https://hf.co/lamm-mit/leaf_LoRA_FLUX_V3).
+    - Experimental bugfixes for various security issues in tools module. Thanks to @hackchang for privately reporting theses issues.
+
   * 🆕 **2026-12-19** : 🔥 ***Weekly update*** 🔥 >
-    - Add support for Chatbot specialized models [bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF](https://hf.co/bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF).
+    - Add support for Chatbot specialized model [bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF](https://hf.co/bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF).
     - Add support for MusicGen model [smarters/musicgen-large-csi](https://hf.co/smarters/musicgen-large-csi).
     - Add support for SDXL model [wssdaas/nova-anime-xl-ilv-19.0](https://hf.co/wssdaas/nova-anime-xl-ilv-19.0).
     - Add support for SDXL LoRA models [rehansaeed-dev/sdxl-lora-cyberpunk](https://hf.co/rehansaeed-dev/sdxl-lora-cyberpunk), [Muapi/louis-comfort-tiffany-style](https://hf.co/Muapi/louis-comfort-tiffany-style), [artificialguybr/ColoringBookRedmond-V2](https://hf.co/artificialguybr/ColoringBookRedmond-V2) and [artificialguybr/LineAniRedmond-LinearMangaSDXL-V2](https://hf.co/artificialguybr/LineAniRedmond-LinearMangaSDXL-V2).
@@ -42,11 +48,6 @@
     - Add support for Flux model [Raelina/Raemu-Flux](https://hf.co/Raelina/Raemu-Flux).
     - Add support for Stable Diffusion 1.5 model [yiki77/vector_style_sd1.5](https://hf.co/yiki77/vector_style_sd1.5).
     - Add support for Flux LoRA models [obsidianab/flux_notion2.0](https://hf.co/obsidianab/flux_notion2.0), [busetolunay/building_flux_lora_v3](https://hf.co/busetolunay/building_flux_lora_v3), [anthienlong/fluxpro-style](https://hf.co/anthienlong/fluxpro-style) and [samim/flow-lora-2](https://hf.co/samim/flow-lora-2).
-
-  * 🆕 **2026-11-21** : 🔥 ***Weekly update*** 🔥 >
-    - Add support for Chatbot model [Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF](https://hf.co/Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF) and specialized model [bartowski/wesjos_Spark-x2.6-4B-HTML-GGUF](https://hf.co/bartowski/wesjos_Spark-x2.6-4B-HTML-GGUF).
-    - Add support for MusicGen model [Z3K3/jubbaModel](https://hf.co/Z3K3/jubbaModel).
-    - Add support for Flux LoRA models [Muapi/m-tal-hurlant-comics-moebius-bilal-druillet](https://hf.co/Muapi/m-tal-hurlant-comics-moebius-bilal-druillet), [daliborkatgmaildotcom/cyberpink](https://hf.co/daliborkatgmaildotcom/cyberpink), [bingbangboom/flux_colorscape](https://hf.co/bingbangboom/flux_colorscape) and [glif/anime-blockprint-style](https://hf.co/glif/anime-blockprint-style).
 
 [Updates archive](https://github.com/Woolverine94/biniou/wiki/Updates-archive)
 
