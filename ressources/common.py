@@ -2617,6 +2617,8 @@ def lora_model_list(model, *args):
             "Muapi/the-mask-comic-anime-film-xl-sd1.5-f1d":("the-mask-comic-anime-film-xl-sd1.5-f1d.safetensors", "cartoon, green mask, green skin, green face"),
             "linoyts/huggy_flux_1_2500_custom_16":("pytorch_lora_weights.safetensors", "a TOK hugging face emoji"),
             "lamm-mit/leaf_LoRA_FLUX_V3":("pytorch_lora_weights.safetensors", "a photo of <leaf microstructure>"),
+            "strangerzonehf/Flux-Claymation-XC-LoRA":("Claymation.safetensors", "Claymation"),
+            "Emuixom/Typography_CoreDeath":("flux_train_replicate-1.safetensors", "deathcore"),
              "-[ 🏆 🐢 🇯🇵 Anime Flux LoRA ]-":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "alvarobartt/ghibli-characters-flux-lora":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "dataautogpt3/FLUX-AestheticAnime":("Flux_1_Dev_LoRA_AestheticAnime.safetensors", ""),
