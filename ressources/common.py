@@ -2619,6 +2619,8 @@ def lora_model_list(model, *args):
             "lamm-mit/leaf_LoRA_FLUX_V3":("pytorch_lora_weights.safetensors", "a photo of <leaf microstructure>"),
             "strangerzonehf/Flux-Claymation-XC-LoRA":("Claymation.safetensors", "Claymation"),
             "Emuixom/Typography_CoreDeath":("flux_train_replicate-1.safetensors", "deathcore"),
+            "Muapi/funko-pop-figures-sdxl-flux":("funko-pop-figures-sdxl-flux.safetensors", "Funko"),
+            "seawolf2357/flux-lora-car-rolls-royce":("flux-lora-car-rolls-royce.safetensors", "car rollsroyce"),
              "-[ 🏆 🐢 🇯🇵 Anime Flux LoRA ]-":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "alvarobartt/ghibli-characters-flux-lora":("ghibli-characters-flux-lora.safetensors", "Ghibli style"),
             "dataautogpt3/FLUX-AestheticAnime":("Flux_1_Dev_LoRA_AestheticAnime.safetensors", ""),
