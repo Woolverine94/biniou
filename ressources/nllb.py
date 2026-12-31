@@ -24,6 +24,7 @@ model_list_nllb_builtin = [
     "facebook/nllb-200-distilled-1.3B",
     "facebook/nllb-200-1.3B",
     "facebook/nllb-200-3.3B",
+    "ychenNLP/nllb-200-3.3B-easyproject",
 ]
 
 for k in range(len(model_list_nllb_builtin)):
